@@ -4,6 +4,14 @@ A single-file WebGL animation of a sunflower plant, rendered entirely using thou
 
 Built with native HTML, CSS, JavaScript, and WebGL, without external libraries or a build process.
 
+> **Live Demo:** Enable GitHub Pages (`Settings → Pages → Deploy from branch: main`) to host it at `https://dharaneezh.github.io/Sunflower/`.
+
+## Preview
+
+The following image illustrates the visual output of the project.
+
+![Sunflower preview](preview.png)
+
 ## What's in the Scene
 
 - **Three upright sunflowers:** Golden-angle phyllotaxis seed disks (`GOLDEN = π * (3 - √5)`) surrounded by two layers of veined ray petals and overlapping green bracts.
@@ -69,5 +77,6 @@ All settings and scene-generation logic are contained in `index.html`.
 ```text
 .
 ├── index.html
-└── README.md
+├── README.md
+└── preview.png
 ```
